@@ -1,5 +1,5 @@
 function validateLogin(email, password) {
-    if (email === "" || password === "") {
+    if (email.trim() === "" || password === "") {
         return "Invalid input";
     }
 
