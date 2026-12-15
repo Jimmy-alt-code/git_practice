@@ -1,10 +1,11 @@
 function validateLogin(email, password) {
-    if (email.trim() === "" || password === "") {
-        return "Invalid input";
-    }
 
-    return "Login details accepted";
+    if (email.trim() === "" || password === "") {
+        return "Email and password are required.";
+    }
+           return "login details successful";
 }
+    
 
 console.log(validateLogin("", "abc123"));
 console.log(validateLogin("   ", "abc123"));
