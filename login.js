@@ -1,7 +1,5 @@
 function validateLogin(email, password) {
-    if (email === "" || password === "") {
-        return "Invalid input";
-    }
+    if (email === "" || password === "") return "Email and password are required.";
 
     return "Login details accepted";
 }
